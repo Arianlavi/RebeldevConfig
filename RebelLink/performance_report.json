@@ -1,30 +1,30 @@
 {
-  "scan_timestamp": "2026-12-06T01:35:54.063399+00:00",
-  "duration_seconds": 381.35,
+  "scan_timestamp": "2026-12-06T10:01:51.672550+00:00",
+  "duration_seconds": 402.71,
   "performance_metrics": {
-    "total_processed": 443,
-    "valid_configs": 113,
+    "total_processed": 434,
+    "valid_configs": 126,
     "duplicates": 0,
-    "failed_tests": 330,
-    "success_rate": 25.51,
-    "avg_latency_ms": 155.13,
-    "avg_score": 98.97
+    "failed_tests": 308,
+    "success_rate": 29.03,
+    "avg_latency_ms": 176.99,
+    "avg_score": 98.82
   },
   "protocol_summary": {
     "vmess": {
-      "count": 20,
-      "avg_lat": 113.15,
-      "avg_score": 99.24566666666666
+      "count": 28,
+      "avg_lat": 148.67857142857142,
+      "avg_score": 99.00880952380952
     },
     "vless": {
-      "count": 37,
-      "avg_lat": 146.32432432432432,
-      "avg_score": 99.0245045045045
+      "count": 32,
+      "avg_lat": 152.9375,
+      "avg_score": 98.98041666666667
     },
     "ss": {
-      "count": 56,
-      "avg_lat": 175.94642857142858,
-      "avg_score": 98.82702380952381
+      "count": 66,
+      "avg_lat": 200.66666666666666,
+      "avg_score": 98.66222222222223
     }
   }
 }
