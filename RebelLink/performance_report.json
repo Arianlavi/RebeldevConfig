@@ -1,35 +1,30 @@
 {
-  "scan_timestamp": "2026-12-26T04:46:04.084565+00:00",
-  "duration_seconds": 280.81,
+  "scan_timestamp": "2026-12-26T11:31:25.031130+00:00",
+  "duration_seconds": 278.81,
   "performance_metrics": {
-    "total_processed": 448,
-    "valid_configs": 61,
+    "total_processed": 440,
+    "valid_configs": 64,
     "duplicates": 0,
-    "failed_tests": 387,
-    "success_rate": 13.62,
-    "avg_latency_ms": 70.97,
-    "avg_score": 99.53
+    "failed_tests": 376,
+    "success_rate": 14.55,
+    "avg_latency_ms": 159.23,
+    "avg_score": 98.94
   },
   "protocol_summary": {
     "vmess": {
-      "count": 21,
-      "avg_lat": 35.142857142857146,
-      "avg_score": 99.76571428571428
+      "count": 20,
+      "avg_lat": 86.65,
+      "avg_score": 99.42233333333334
     },
     "vless": {
-      "count": 18,
-      "avg_lat": 94.61111111111111,
-      "avg_score": 99.36925925925925
+      "count": 20,
+      "avg_lat": 257.85,
+      "avg_score": 98.28099999999999
     },
     "ss": {
-      "count": 22,
-      "avg_lat": 85.81818181818181,
-      "avg_score": 99.4278787878788
-    },
-    "trojan": {
-      "count": 0,
-      "avg_lat": 0.0,
-      "avg_score": 0.0
+      "count": 24,
+      "avg_lat": 137.54166666666666,
+      "avg_score": 99.08305555555556
     }
   }
 }
